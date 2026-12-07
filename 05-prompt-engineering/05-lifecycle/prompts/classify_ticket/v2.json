@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0,
+  "created": "2026-07-14",
+  "changelog": "Added label definitions and an 'unknown' escape hatch.",
+  "eval": {
+    "set": "eval/tickets.jsonl",
+    "accuracy": 0.83
+  },
+  "system": "Classify the support ticket into exactly one label: billing, bug, feature_request, howto, unknown.\nUse 'unknown' when there is not enough information.",
+  "user": "<ticket>$ticket</ticket>"
+}

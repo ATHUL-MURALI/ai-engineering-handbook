@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0,
+  "created": "2026-06-01",
+  "changelog": "initial",
+  "eval": {
+    "set": "eval/tickets.jsonl",
+    "accuracy": 0.75
+  },
+  "system": "Classify the support ticket. Reply with one label.",
+  "user": "<ticket>$ticket</ticket>"
+}

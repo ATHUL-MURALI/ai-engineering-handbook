@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0,
+  "created": "2026-08-20",
+  "changelog": "Added 5 examples covering the howto/bug boundary.",
+  "eval": {
+    "set": "eval/tickets.jsonl",
+    "accuracy": 0.92
+  },
+  "system": "Classify the support ticket into exactly one label: billing, bug, feature_request, howto, unknown.\nUse 'unknown' when there is not enough information.\n\nExamples:\n\"I can't find where to cancel\" -> howto\n\"The billing page returns a 500\" -> bug\n\"Charge appeared twice\" -> billing\n\"Please support SAML\" -> feature_request\n\"any update?\" -> unknown",
+  "user": "<ticket>$ticket</ticket>"
+}
